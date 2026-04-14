@@ -1,8 +1,40 @@
+.DS_Store
 __pycache__/
 *.pyc
+*.pdf
+!coding-resource/*.pdf
 .env
-.DS_Store
+
+# Runtime output directories
 output/
 sermon-output/
 tmux-*.log
+
+# Context Preservation System — session-specific runtime data
+.claude/context-snapshots/
+
+# D-1: Workflow runtime directories (generated during workflow execution)
+verification-logs/
+autopilot-logs/
+pacs-logs/
+review-logs/
+diagnosis-logs/
+translations/*
+!translations/glossary.yaml
+
+# TDD Guard toggle — personal workflow setting (not shared)
+.tdd-guard
+
+# Setup Hook logs — runtime diagnostics (regenerated on each run)
+.claude/hooks/*.log
+
+# Runtime artifacts generated inside scripts directory
+.claude/hooks/scripts/.claude/
+
+# Pytest cache
+.pytest_cache/
+
+# Sermon workflow runtime data (generated during workflow execution)
 state.yaml
+state.yml
+state.json
